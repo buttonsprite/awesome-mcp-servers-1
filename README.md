@@ -476,6 +476,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Art and literature services.
 
 - <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" height="14"/> [MCP Open Library](https://github.com/8enSmith/mcp-open-library) - A Model Context Protocol (MCP) server for the Internet Archive's Open Library API that enables AI assistants to search for book and author information.
+- <img src="https://mywishbywish.com/icon.svg" height="14"/> [BaZi True Solar Time & Oracle MCP](https://github.com/buttonsprite/bazi-true-solar-mcp) - Zero-dependency True Solar Time (真太阳时), Chinese BaZi Four Pillars (八字排盘), Day Master synastry, Annual Transit, and Guanyin 100 Oracle Lots MCP & A2A server by [Wish by Wish](https://mywishbywish.com).
 
 <br />
 
